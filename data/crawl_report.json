@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-04T19:50:17",
+ "started_at": "2026-12-05T04:35:07",
  "sources": [
   {
    "id": "www",
@@ -41,7 +41,7 @@
      "section": "通知公告",
      "mode": "filter",
      "pages": 3,
-     "items": 5,
+     "items": 4,
      "kept": 0
     }
    ],
@@ -514,11 +514,11 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-04T20:00:49",
+ "finished_at": "2026-12-05T04:48:54",
  "total": 1247,
  "campus_counts": {
-  "未注明": 767,
-  "良乡校区": 176,
+  "未注明": 768,
+  "良乡校区": 175,
   "望京校区": 82,
   "线上": 207,
   "校外": 15
