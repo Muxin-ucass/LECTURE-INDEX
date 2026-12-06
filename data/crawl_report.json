@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-05T19:27:29",
+ "started_at": "2026-12-06T04:07:44",
  "sources": [
   {
    "id": "www",
@@ -514,7 +514,7 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-05T19:38:58",
+ "finished_at": "2026-12-06T04:26:00",
  "total": 1247,
  "campus_counts": {
   "未注明": 767,
