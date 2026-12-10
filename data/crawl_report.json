@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-10T01:39:18",
+ "started_at": "2026-12-10T11:23:56",
  "sources": [
   {
    "id": "www",
@@ -87,8 +87,8 @@
      "section": "活动预告",
      "mode": "all",
      "pages": 24,
-     "items": 239,
-     "kept": 238
+     "items": 233,
+     "kept": 232
     },
     {
      "url": "https://law.ucass.edu.cn/xsky/xshd.htm",
@@ -99,7 +99,7 @@
      "kept": 43
     }
    ],
-   "kept": 281
+   "kept": 275
   },
   {
    "id": "phil",
@@ -210,11 +210,11 @@
      "section": "学术活动",
      "mode": "filter",
      "pages": 6,
-     "items": 52,
-     "kept": 23
+     "items": 60,
+     "kept": 26
     }
    ],
-   "kept": 30
+   "kept": 33
   },
   {
    "id": "shymzxy",
@@ -514,11 +514,11 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-10T01:50:52",
- "total": 1248,
+ "finished_at": "2026-12-10T11:39:55",
+ "total": 1244,
  "campus_counts": {
-  "良乡校区": 175,
-  "未注明": 769,
+  "良乡校区": 174,
+  "未注明": 766,
   "望京校区": 82,
   "线上": 207,
   "校外": 15
