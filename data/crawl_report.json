@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-10T11:23:56",
+ "started_at": "2026-12-11T04:36:33",
  "sources": [
   {
    "id": "www",
@@ -41,7 +41,7 @@
      "section": "通知公告",
      "mode": "filter",
      "pages": 3,
-     "items": 4,
+     "items": 2,
      "kept": 0
     }
    ],
@@ -514,7 +514,7 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-10T11:39:55",
+ "finished_at": "2026-12-11T04:54:01",
  "total": 1244,
  "campus_counts": {
   "良乡校区": 174,
