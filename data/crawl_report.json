@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-16T20:23:14",
+ "started_at": "2026-12-17T03:23:16",
  "sources": [
   {
    "id": "www",
@@ -210,11 +210,11 @@
      "section": "学术活动",
      "mode": "filter",
      "pages": 6,
-     "items": 59,
-     "kept": 27
+     "items": 52,
+     "kept": 26
     }
    ],
-   "kept": 34
+   "kept": 33
   },
   {
    "id": "shymzxy",
@@ -514,11 +514,11 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-16T20:34:49",
- "total": 1246,
+ "finished_at": "2026-12-17T03:36:27",
+ "total": 1245,
  "campus_counts": {
-  "良乡校区": 169,
-  "未注明": 772,
+  "良乡校区": 167,
+  "未注明": 773,
   "望京校区": 82,
   "线上": 208,
   "校外": 15
