@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-21T20:22:55",
+ "started_at": "2026-12-22T04:01:17",
  "sources": [
   {
    "id": "www",
@@ -148,8 +148,8 @@
      "section": "学术讲座",
      "mode": "all",
      "pages": 6,
-     "items": 84,
-     "kept": 84
+     "items": 85,
+     "kept": 85
     },
     {
      "url": "https://bs.ucass.edu.cn/xsky/xshd.htm",
@@ -160,7 +160,7 @@
      "kept": 14
     }
    ],
-   "kept": 98
+   "kept": 99
   },
   {
    "id": "se",
@@ -514,13 +514,13 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-21T20:37:23",
- "total": 1250,
+ "finished_at": "2026-12-22T04:15:44",
+ "total": 1251,
  "campus_counts": {
+  "望京校区": 84,
   "良乡校区": 172,
-  "未注明": 774,
-  "望京校区": 83,
-  "线上": 206,
+  "未注明": 772,
+  "线上": 208,
   "校外": 15
  }
 }
