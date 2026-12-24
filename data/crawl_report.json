@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-24T03:33:23",
+ "started_at": "2026-12-24T17:52:36",
  "sources": [
   {
    "id": "www",
@@ -340,7 +340,7 @@
      "section": "新闻动态",
      "mode": "filter",
      "pages": 3,
-     "items": 22,
+     "items": 23,
      "kept": 8
     }
    ],
@@ -514,7 +514,7 @@
    "error": "page_fetch_failed"
   }
  ],
- "finished_at": "2026-12-24T03:48:08",
+ "finished_at": "2026-12-24T18:06:14",
  "total": 1251,
  "campus_counts": {
   "望京校区": 84,
